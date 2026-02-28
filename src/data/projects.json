@@ -1,0 +1,45 @@
+[
+
+    {
+        "title":"Ecommerce Web App",
+        "img":"../images/ecommerce.png",
+        "desc":"Developed an e-commerce web app using MERN stack",
+        "skills":["React","Node","Express","Mongo","Redux-Toolkit"],
+        "demo":"NULL",
+        "source":"https://github.com/manikronty/E-commerce",
+        "tag":["All","Web"]
+
+    },
+    {
+        "title":"Blog System",
+        "img":"../images/Blog_system.png",
+        "desc":"A simple article blog application",
+        "skills":["React","TailWind","firebase"],
+        "demo":"https://blog-system-wine.vercel.app/",
+        "source":"https://github.com/manikronty/Blog-system",
+        "tag":["All","Web"]
+
+    },
+    {
+        "title":"Netflix-GPT",
+        "img":"../images/Netflix.png",
+        "desc":"Developed Netflix gpt clone",
+        "skills":["React","TailWind","Redux-Toolkit"],
+        "demo":"NULL",
+        "source":"https://github.com/manikronty/Netflix-gpt",
+        "tag":["All","Web"]
+
+    },
+    {
+        "title":"Homely",
+        "img":"../images/homely.png",
+        "desc":"An Online Renting Application",
+        "skills":["Kotlin","MySQL","Android Studio"],
+        "demo":"NULL",
+        "source":"https://github.com/manikronty/Homely",
+        "tag":["All","Mobile"]
+
+    }
+    
+   
+]
